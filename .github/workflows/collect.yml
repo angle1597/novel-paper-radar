@@ -1,0 +1,44 @@
+name: collect-novel-papers
+
+on:
+  schedule:
+    - cron: "0 */2 * * *" # every 2 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-novel-papers
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect novel-writing paper metadata
+        env:
+          TZ: Asia/Shanghai
+        run: python3 collect.py
+      - name: Commit snapshot only if new papers found
+        run: |
+          NEW=$(python3 -c "import json,glob; fs=sorted(glob.glob('data/*/summary.json')); print(json.load(open(fs[-1]))['new_papers'] if fs else 0)")
+          echo "new_papers=$NEW"
+          if [ "$NEW" = "0" ]; then
+            echo "No new papers; skipping commit to avoid noise."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes; nothing to commit."
+          else
+            git commit -m "data: novel paper snapshot $(TZ=Asia/Shanghai date +%F) (+$NEW new)"
+            git push
+          fi
