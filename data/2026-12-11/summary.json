@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "total_dedup": 137,
+  "new_papers": 137,
+  "known_total": 137,
+  "queries": [
+    "long-form story generation large language model",
+    "long novel generation LLM",
+    "long-form fiction generation language model",
+    "story generation coherence large language model",
+    "narrative planning language model story",
+    "story consistency character consistency LLM writing",
+    "LLM creative writing evaluation",
+    "book generation large language model chapters",
+    "narrative generation plot planning neural",
+    "creative writing large language models coherence evaluation"
+  ],
+  "per_query": 20,
+  "raw_counts_by_source": {
+    "arxiv": 157,
+    "semanticscholar": 0,
+    "openalex": 0
+  },
+  "errors": {
+    "semanticscholar|long-form story generation large language model": "HTTPError: HTTP Error 429: ",
+    "openalex|long-form story generation large language model": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|long novel generation LLM": "HTTPError: HTTP Error 429: ",
+    "openalex|long novel generation LLM": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|long-form fiction generation language model": "HTTPError: HTTP Error 429: ",
+    "openalex|long-form fiction generation language model": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|story generation coherence large language model": "HTTPError: HTTP Error 429: ",
+    "openalex|story generation coherence large language model": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|narrative planning language model story": "HTTPError: HTTP Error 429: ",
+    "openalex|narrative planning language model story": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|story consistency character consistency LLM writing": "HTTPError: HTTP Error 429: ",
+    "openalex|story consistency character consistency LLM writing": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|LLM creative writing evaluation": "HTTPError: HTTP Error 429: ",
+    "openalex|LLM creative writing evaluation": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|book generation large language model chapters": "HTTPError: HTTP Error 429: ",
+    "openalex|book generation large language model chapters": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|narrative generation plot planning neural": "HTTPError: HTTP Error 429: ",
+    "openalex|narrative generation plot planning neural": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|creative writing large language models coherence evaluation": "HTTPError: HTTP Error 429: ",
+    "openalex|creative writing large language models coherence evaluation": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "top10_by_relevance": [
+    {
+      "title": "From Personas to Plot: Character-Grounded Multi-Agent Story Generation for Long-Form Narratives",
+      "year": 2026,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2607.00918v2",
+      "relevance_score": 19.0
+    },
+    {
+      "title": "StoryWriter: A Multi-Agent Framework for Long Story Generation",
+      "year": 2025,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2506.16445v1",
+      "relevance_score": 17.0
+    },
+    {
+      "title": "Collective Critics for Creative Story Generation",
+      "year": 2024,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2410.02428v1",
+      "relevance_score": 14.0
+    },
+    {
+      "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
+      "year": 2026,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2612.02922v1",
+      "relevance_score": 14.0
+    },
+    {
+      "title": "Scaling Long-Form Story Generation via Narrative State Tracking",
+      "year": 2026,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2609.35759v1",
+      "relevance_score": 14.0
+    },
+    {
+      "title": "StoryBox: Collaborative Multi-Agent Simulation for Hybrid Bottom-Up Long-Form Story Generation Using Large Language Models",
+      "year": 2025,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2510.11618v3",
+      "relevance_score": 13.0
+    },
+    {
+      "title": "Content Planning for Neural Story Generation with Aristotelian Rescoring",
+      "year": 2020,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2009.09870v2",
+      "relevance_score": 12.0
+    },
+    {
+      "title": "ConWriter: Transition-Constrained Stateful Long-Form Story Generation with Lightweight Neuro-Symbolic Consistency Control",
+      "year": 2026,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2608.05169v2",
+      "relevance_score": 12.0
+    },
+    {
+      "title": "Learning to Reason for Long-Form Story Generation",
+      "year": 2025,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2503.22828v2",
+      "relevance_score": 12.0
+    },
+    {
+      "title": "Narrative World Model: Narratology-Grounded Writer Memory for Long-Form Fiction",
+      "year": 2026,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2607.05577v1",
+      "relevance_score": 12.0
+    }
+  ]
+}
