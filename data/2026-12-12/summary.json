@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-12",
+  "total_dedup": 217,
+  "new_papers": 20,
+  "known_total": 318,
+  "queries": [
+    "long-form story generation large language model",
+    "long novel generation LLM",
+    "long-form fiction generation language model",
+    "story generation coherence large language model",
+    "narrative planning language model story",
+    "story consistency character consistency LLM writing",
+    "LLM creative writing evaluation",
+    "book generation large language model chapters",
+    "narrative generation plot planning neural",
+    "creative writing large language models coherence evaluation"
+  ],
+  "per_query": 20,
+  "raw_counts_by_source": {
+    "arxiv": 68,
+    "semanticscholar": 0,
+    "openalex": 200
+  },
+  "errors": {
+    "semanticscholar|long-form story generation large language model": "HTTPError: HTTP Error 429: ",
+    "arxiv|long novel generation LLM": "TimeoutError: The read operation timed out",
+    "semanticscholar|long novel generation LLM": "HTTPError: HTTP Error 429: ",
+    "arxiv|long-form fiction generation language model": "TimeoutError: The read operation timed out",
+    "semanticscholar|long-form fiction generation language model": "HTTPError: HTTP Error 429: ",
+    "arxiv|story generation coherence large language model": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|story generation coherence large language model": "HTTPError: HTTP Error 429: ",
+    "arxiv|narrative planning language model story": "TimeoutError: The read operation timed out",
+    "semanticscholar|narrative planning language model story": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|story consistency character consistency LLM writing": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|LLM creative writing evaluation": "HTTPError: HTTP Error 429: ",
+    "arxiv|book generation large language model chapters": "TimeoutError: The read operation timed out",
+    "semanticscholar|book generation large language model chapters": "HTTPError: HTTP Error 429: ",
+    "arxiv|narrative generation plot planning neural": "HTTPError: HTTP Error 429: Too Many Requests",
+    "semanticscholar|narrative generation plot planning neural": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|creative writing large language models coherence evaluation": "HTTPError: HTTP Error 429: "
+  },
+  "top10_by_relevance": [
+    {
+      "title": "Hierarchical Neural Story Generation",
+      "year": 2018,
+      "citation_count": 2597,
+      "url": "https://doi.org/10.18653/v1/p18-1082",
+      "relevance_score": 17.86
+    },
+    {
+      "title": "Content Planning for Neural Story Generation with Aristotelian Rescoring",
+      "year": 2020,
+      "citation_count": 168,
+      "url": "http://arxiv.org/abs/2009.09870v2",
+      "relevance_score": 17.13
+    },
+    {
+      "title": "From Personas to Plot: Character-Grounded Multi-Agent Story Generation for Long-Form Narratives",
+      "year": 2026,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2607.00918v2",
+      "relevance_score": 17.0
+    },
+    {
+      "title": "A Confederacy of Models: a Comprehensive Evaluation of LLMs on Creative Writing",
+      "year": 2023,
+      "citation_count": 214,
+      "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.966",
+      "relevance_score": 16.37
+    },
+    {
+      "title": "Bayesian Narrative: Probability, Plot and the Shape of the Fictional World",
+      "year": 2014,
+      "citation_count": 120,
+      "url": "https://doi.org/10.1515/ang-2014-0075",
+      "relevance_score": 15.8
+    },
+    {
+      "title": "Lost in Stories: Consistency Bugs in Long Story Generation by LLMs",
+      "year": 2026,
+      "citation_count": 15,
+      "url": "http://arxiv.org/abs/2603.05890v1",
+      "relevance_score": 15.77
+    },
+    {
+      "title": "Evaluating Creative Short Story Generation in Humans and Large Language Models",
+      "year": 2024,
+      "citation_count": 72,
+      "url": "http://arxiv.org/abs/2411.02316",
+      "relevance_score": 15.29
+    },
+    {
+      "title": "Scaling Long-Form Story Generation via Narrative State Tracking",
+      "year": 2026,
+      "citation_count": 2,
+      "url": "http://arxiv.org/abs/2609.35759v1",
+      "relevance_score": 15.1
+    },
+    {
+      "title": "StoryBox: Collaborative Multi-Agent Simulation for Hybrid Bottom-Up Long-Form Story Generation Using Large Language Models",
+      "year": 2025,
+      "citation_count": 7,
+      "url": "http://arxiv.org/abs/2510.11618v3",
+      "relevance_score": 15.08
+    },
+    {
+      "title": "Using stories, narratives, and storytelling in energy and climate change research",
+      "year": 2017,
+      "citation_count": 603,
+      "url": "https://doi.org/10.1016/j.erss.2017.06.034",
+      "relevance_score": 14.4
+    }
+  ]
+}
