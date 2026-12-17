@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "total_dedup": 266,
-  "new_papers": 2,
-  "known_total": 370,
+  "total_dedup": 278,
+  "new_papers": 12,
+  "known_total": 382,
   "queries": [
     "long-form story generation large language model",
     "long novel generation LLM",
@@ -18,7 +18,7 @@
   "per_query": 20,
   "raw_counts_by_source": {
     "arxiv": 157,
-    "semanticscholar": 0,
+    "semanticscholar": 20,
     "openalex": 200
   },
   "errors": {
@@ -28,7 +28,6 @@
     "semanticscholar|story generation coherence large language model": "HTTPError: HTTP Error 429: ",
     "semanticscholar|narrative planning language model story": "HTTPError: HTTP Error 429: ",
     "semanticscholar|story consistency character consistency LLM writing": "HTTPError: HTTP Error 429: ",
-    "semanticscholar|LLM creative writing evaluation": "HTTPError: HTTP Error 429: ",
     "semanticscholar|book generation large language model chapters": "HTTPError: HTTP Error 429: ",
     "semanticscholar|narrative generation plot planning neural": "HTTPError: HTTP Error 429: ",
     "semanticscholar|creative writing large language models coherence evaluation": "HTTPError: HTTP Error 429: "
