@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-20",
+  "total_dedup": 299,
+  "new_papers": 12,
+  "known_total": 452,
+  "queries": [
+    "long-form story generation large language model",
+    "long novel generation LLM",
+    "long-form fiction generation language model",
+    "story generation coherence large language model",
+    "narrative planning language model story",
+    "story consistency character consistency LLM writing",
+    "LLM creative writing evaluation",
+    "book generation large language model chapters",
+    "narrative generation plot planning neural",
+    "creative writing large language models coherence evaluation"
+  ],
+  "per_query": 20,
+  "raw_counts_by_source": {
+    "arxiv": 157,
+    "semanticscholar": 40,
+    "openalex": 200
+  },
+  "errors": {
+    "semanticscholar|long-form story generation large language model": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|long novel generation LLM": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|long-form fiction generation language model": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|story consistency character consistency LLM writing": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|LLM creative writing evaluation": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|book generation large language model chapters": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|narrative generation plot planning neural": "HTTPError: HTTP Error 429: ",
+    "semanticscholar|creative writing large language models coherence evaluation": "HTTPError: HTTP Error 429: "
+  },
+  "top10_by_relevance": [
+    {
+      "title": "StoryWriter: A Multi-Agent Framework for Long Story Generation",
+      "year": 2025,
+      "citation_count": 32,
+      "url": "http://arxiv.org/abs/2506.16445v1",
+      "relevance_score": 20.5
+    },
+    {
+      "title": "From Personas to Plot: Character-Grounded Multi-Agent Story Generation for Long-Form Narratives",
+      "year": 2026,
+      "citation_count": "",
+      "url": "http://arxiv.org/abs/2607.00918v2",
+      "relevance_score": 19.0
+    },
+    {
+      "title": "Content Planning for Neural Story Generation with Aristotelian Rescoring",
+      "year": 2020,
+      "citation_count": 170,
+      "url": "http://arxiv.org/abs/2009.09870v2",
+      "relevance_score": 17.14
+    },
+    {
+      "title": "A Confederacy of Models: a Comprehensive Evaluation of LLMs on Creative Writing",
+      "year": 2023,
+      "citation_count": 216,
+      "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.966",
+      "relevance_score": 16.38
+    },
+    {
+      "title": "Lost in Stories: Consistency Bugs in Long Story Generation by LLMs",
+      "year": 2026,
+      "citation_count": 19,
+      "url": "http://arxiv.org/abs/2603.05890v1",
+      "relevance_score": 16.0
+    },
+    {
+      "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
+      "year": 2026,
+      "citation_count": 0,
+      "url": "http://arxiv.org/abs/2612.02922v1",
+      "relevance_score": 16.0
+    },
+    {
+      "title": "Hierarchical Neural Story Generation",
+      "year": 2018,
+      "citation_count": 2651,
+      "url": "https://doi.org/10.18653/v1/p18-1082",
+      "relevance_score": 15.88
+    },
+    {
+      "title": "Learning to Reason for Long-Form Story Generation",
+      "year": 2025,
+      "citation_count": 46,
+      "url": "http://arxiv.org/abs/2503.22828v2",
+      "relevance_score": 15.85
+    },
+    {
+      "title": "Bayesian Narrative: Probability, Plot and the Shape of the Fictional World",
+      "year": 2014,
+      "citation_count": 123,
+      "url": "https://doi.org/10.1515/ang-2014-0075",
+      "relevance_score": 15.82
+    },
+    {
+      "title": "StoryVerse: Towards Co-authoring Dynamic Plot with LLM-based Character Simulation via Narrative Planning",
+      "year": 2024,
+      "citation_count": 77,
+      "url": "http://arxiv.org/abs/2405.13042v2",
+      "relevance_score": 15.36
+    }
+  ]
+}
