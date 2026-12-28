@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "total_dedup": 230,
-  "new_papers": 27,
-  "known_total": 502,
+  "total_dedup": 262,
+  "new_papers": 1,
+  "known_total": 503,
   "queries": [
     "long-form story generation large language model",
     "long novel generation LLM",
@@ -17,21 +17,16 @@
   ],
   "per_query": 20,
   "raw_counts_by_source": {
-    "arxiv": 62,
-    "semanticscholar": 20,
+    "arxiv": 157,
+    "semanticscholar": 0,
     "openalex": 200
   },
   "errors": {
-    "arxiv|long-form story generation large language model": "HTTPError: HTTP Error 429: Too Many Requests",
     "semanticscholar|long-form story generation large language model": "HTTPError: HTTP Error 429: ",
-    "arxiv|long novel generation LLM": "HTTPError: HTTP Error 429: Too Many Requests",
-    "arxiv|long-form fiction generation language model": "HTTPError: HTTP Error 429: Unknown Error",
+    "semanticscholar|long novel generation LLM": "HTTPError: HTTP Error 429: ",
     "semanticscholar|long-form fiction generation language model": "HTTPError: HTTP Error 429: ",
-    "arxiv|story generation coherence large language model": "TimeoutError: The read operation timed out",
     "semanticscholar|story generation coherence large language model": "HTTPError: HTTP Error 429: ",
-    "arxiv|narrative planning language model story": "HTTPError: HTTP Error 429: Unknown Error",
     "semanticscholar|narrative planning language model story": "HTTPError: HTTP Error 429: ",
-    "arxiv|story consistency character consistency LLM writing": "HTTPError: HTTP Error 429: Too Many Requests",
     "semanticscholar|story consistency character consistency LLM writing": "HTTPError: HTTP Error 429: ",
     "semanticscholar|LLM creative writing evaluation": "HTTPError: HTTP Error 429: ",
     "semanticscholar|book generation large language model chapters": "HTTPError: HTTP Error 429: ",
@@ -43,14 +38,28 @@
       "title": "From Personas to Plot: Character-Grounded Multi-Agent Story Generation for Long-Form Narratives",
       "year": 2026,
       "citation_count": 3,
-      "url": "https://arxiv.org/abs/2607.00918",
-      "relevance_score": 17.39
+      "url": "http://arxiv.org/abs/2607.00918v2",
+      "relevance_score": 20.39
+    },
+    {
+      "title": "StoryWriter: A Multi-Agent Framework for Long Story Generation",
+      "year": 2025,
+      "citation_count": 25,
+      "url": "http://arxiv.org/abs/2506.16445v1",
+      "relevance_score": 20.26
+    },
+    {
+      "title": "Collective Critics for Creative Story Generation",
+      "year": 2024,
+      "citation_count": 52,
+      "url": "http://arxiv.org/abs/2410.02428v1",
+      "relevance_score": 17.97
     },
     {
       "title": "Content Planning for Neural Story Generation with Aristotelian Rescoring",
       "year": 2020,
       "citation_count": 171,
-      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.351",
+      "url": "http://arxiv.org/abs/2009.09870v2",
       "relevance_score": 17.15
     },
     {
@@ -61,10 +70,24 @@
       "relevance_score": 16.39
     },
     {
+      "title": "Lost in Stories: Consistency Bugs in Long Story Generation by LLMs",
+      "year": 2026,
+      "citation_count": 20,
+      "url": "http://arxiv.org/abs/2603.05890v1",
+      "relevance_score": 16.04
+    },
+    {
+      "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
+      "year": 2026,
+      "citation_count": 0,
+      "url": "http://arxiv.org/abs/2612.02922v1",
+      "relevance_score": 16.0
+    },
+    {
       "title": "Learning to Reason for Long-Form Story Generation",
       "year": 2025,
       "citation_count": 49,
-      "url": "https://doi.org/10.52202/087201-0397",
+      "url": "http://arxiv.org/abs/2503.22828v2",
       "relevance_score": 15.91
     },
     {
@@ -75,39 +98,11 @@
       "relevance_score": 15.83
     },
     {
-      "title": "Collective Critics for Creative Story Generation",
+      "title": "StoryVerse: Towards Co-authoring Dynamic Plot with LLM-based Character Simulation via Narrative Planning",
       "year": 2024,
-      "citation_count": 52,
-      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.1046",
-      "relevance_score": 13.97
-    },
-    {
-      "title": "LongGenBench: Benchmarking Long-Form Generation in Long Context LLMs",
-      "year": 2025,
-      "citation_count": 82,
-      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/141304a37d59ec7f116f3535f1b74bde-Abstract-Conference.html",
-      "relevance_score": 13.42
-    },
-    {
-      "title": "Evaluating Creative Short Story Generation in Humans and Large Language Models",
-      "year": 2024,
-      "citation_count": 77,
-      "url": "http://arxiv.org/abs/2411.02316v5",
-      "relevance_score": 13.36
-    },
-    {
-      "title": "Long-form factuality in large language models",
-      "year": 2024,
-      "citation_count": 563,
-      "url": "https://doi.org/10.52202/079017-2567",
-      "relevance_score": 13.34
-    },
-    {
-      "title": "Lost in Stories: Consistency Bugs in Long Story Generation by LLMs",
-      "year": 2026,
-      "citation_count": 20,
-      "url": "https://doi.org/10.18653/v1/2026.findings-acl.410",
-      "relevance_score": 13.04
+      "citation_count": 79,
+      "url": "http://arxiv.org/abs/2405.13042v2",
+      "relevance_score": 15.38
     }
   ]
 }
