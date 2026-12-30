@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
-  "total_dedup": 278,
-  "new_papers": 1,
-  "known_total": 504,
+  "total_dedup": 256,
+  "new_papers": 4,
+  "known_total": 508,
   "queries": [
     "long-form story generation large language model",
     "long novel generation LLM",
@@ -17,19 +17,24 @@
   ],
   "per_query": 20,
   "raw_counts_by_source": {
-    "arxiv": 157,
-    "semanticscholar": 20,
+    "arxiv": 80,
+    "semanticscholar": 40,
     "openalex": 200
   },
   "errors": {
     "semanticscholar|long-form story generation large language model": "HTTPError: HTTP Error 429: ",
     "semanticscholar|long novel generation LLM": "HTTPError: HTTP Error 429: ",
+    "arxiv|long-form fiction generation language model": "TimeoutError: The read operation timed out",
+    "semanticscholar|long-form fiction generation language model": "HTTPError: HTTP Error 429: ",
+    "arxiv|story generation coherence large language model": "HTTPError: HTTP Error 429: Unknown Error",
     "semanticscholar|story generation coherence large language model": "HTTPError: HTTP Error 429: ",
-    "semanticscholar|narrative planning language model story": "HTTPError: HTTP Error 429: ",
+    "arxiv|narrative planning language model story": "HTTPError: HTTP Error 429: Unknown Error",
+    "arxiv|story consistency character consistency LLM writing": "HTTPError: HTTP Error 429: Unknown Error",
     "semanticscholar|story consistency character consistency LLM writing": "HTTPError: HTTP Error 429: ",
     "semanticscholar|LLM creative writing evaluation": "HTTPError: HTTP Error 429: ",
-    "semanticscholar|book generation large language model chapters": "HTTPError: HTTP Error 429: ",
+    "arxiv|narrative generation plot planning neural": "TimeoutError: The read operation timed out",
     "semanticscholar|narrative generation plot planning neural": "HTTPError: HTTP Error 429: ",
+    "arxiv|creative writing large language models coherence evaluation": "HTTPError: HTTP Error 429: Unknown Error",
     "semanticscholar|creative writing large language models coherence evaluation": "HTTPError: HTTP Error 429: "
   },
   "top10_by_relevance": [
@@ -45,21 +50,7 @@
       "year": 2025,
       "citation_count": 25,
       "url": "http://arxiv.org/abs/2506.16445v1",
-      "relevance_score": 20.26
-    },
-    {
-      "title": "Collective Critics for Creative Story Generation",
-      "year": 2024,
-      "citation_count": 52,
-      "url": "http://arxiv.org/abs/2410.02428v1",
-      "relevance_score": 17.97
-    },
-    {
-      "title": "Learning to Reason for Long-Form Story Generation",
-      "year": 2025,
-      "citation_count": 49,
-      "url": "http://arxiv.org/abs/2503.22828v2",
-      "relevance_score": 17.91
+      "relevance_score": 18.26
     },
     {
       "title": "Content Planning for Neural Story Generation with Aristotelian Rescoring",
@@ -83,11 +74,11 @@
       "relevance_score": 16.04
     },
     {
-      "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
-      "year": 2026,
-      "citation_count": 0,
-      "url": "http://arxiv.org/abs/2612.02922v1",
-      "relevance_score": 16.0
+      "title": "Learning to Reason for Long-Form Story Generation",
+      "year": 2025,
+      "citation_count": 49,
+      "url": "http://arxiv.org/abs/2503.22828v2",
+      "relevance_score": 15.91
     },
     {
       "title": "Bayesian Narrative: Probability, Plot and the Shape of the Fictional World",
@@ -97,11 +88,25 @@
       "relevance_score": 15.83
     },
     {
-      "title": "StoryVerse: Towards Co-authoring Dynamic Plot with LLM-based Character Simulation via Narrative Planning",
+      "title": "StoryBox: Collaborative Multi-Agent Simulation for Hybrid Bottom-Up Long-Form Story Generation Using Large Language Models",
+      "year": 2025,
+      "citation_count": 7,
+      "url": "http://arxiv.org/abs/2510.11618v3",
+      "relevance_score": 15.08
+    },
+    {
+      "title": "Evaluating Narrative Coherence in Collaborative Storytelling with Generative AI",
+      "year": 2025,
+      "citation_count": 3,
+      "url": "https://www.semanticscholar.org/paper/7ec8e1e3c7cffa2648d5b7ecf0a92f1badc20c4f",
+      "relevance_score": 14.39
+    },
+    {
+      "title": "Collective Critics for Creative Story Generation",
       "year": 2024,
-      "citation_count": 79,
-      "url": "http://arxiv.org/abs/2405.13042v2",
-      "relevance_score": 15.38
+      "citation_count": 52,
+      "url": "http://arxiv.org/abs/2410.02428v1",
+      "relevance_score": 13.97
     }
   ]
 }
